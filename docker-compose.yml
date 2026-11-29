@@ -1,0 +1,35 @@
+## Laboratorio Heartbleed (CVE-2014-0160) completo en Docker: servidor
+## vulnerable + cliente victima + dos posibles atacantes (Python y metasploit).
+
+services:
+  servidor:
+    # Imagen vulnerable
+    image: jas9reet/heartbleed
+    container_name: hb-servidor
+    command: sh -c "/etc/init.d/mysql start >/dev/null 2>&1; exec apache2ctl -DFOREGROUND"
+    ports:
+      - "8443:443"
+
+  cliente:
+    build: ./cliente
+    container_name: hb-cliente
+    depends_on:
+      - servidor
+
+  atacante:
+    build: ./atacante
+    container_name: hb-atacante
+    depends_on:
+      - servidor
+
+  ## Alternativa por si se quiere hacer el ataque
+  ## a traves de metasploit
+
+  #metasploit:
+  #  image: metasploitframework/metasploit-framework
+  #  container_name: hb-metasploit
+  #  command: sleep infinity
+  #  volumes:
+  #    - ./metasploit:/lab:ro
+  #  depends_on:
+  #    - servidor
