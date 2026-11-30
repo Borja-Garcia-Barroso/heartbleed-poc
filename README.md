@@ -11,9 +11,7 @@ Demo educativa del fallo **Heartbleed**. Todo en contenedores, sin Kali.
 
 ## Demostración en vídeo
 
-<video src="./Heartbleed_Lab.mp4" controls width="720"></video>
-
-▶️ [Ver / descargar el vídeo (`Heartbleed_Lab.mp4`)](./Heartbleed_Lab.mp4) — por si tu visor no lo reproduce incrustado.
+https://github.com/user-attachments/assets/76c7c708-79d6-4051-b1aa-e929eabb827b
 
 ## Requisitos
 Solo Docker (con el plugin `compose`). Nada más.
