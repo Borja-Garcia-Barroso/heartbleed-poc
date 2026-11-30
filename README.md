@@ -9,6 +9,12 @@ Demo educativa del fallo **Heartbleed**. Todo en contenedores, sin Kali.
 | `atacante` | Exploit en **Python** (sin metasploit): roba memoria del servidor y saca los secretos **sin autenticarse**. |
 | `metasploit` | Atacante alternativo: el módulo de **metasploit** del vídeo, por si lo quieres enseñar también. |
 
+## Demostración en vídeo
+
+<video src="./Heartbleed_Lab.mp4" controls width="720"></video>
+
+▶️ [Ver / descargar el vídeo (`Heartbleed_Lab.mp4`)](./Heartbleed_Lab.mp4) — por si tu visor no lo reproduce incrustado.
+
 ## Requisitos
 Solo Docker (con el plugin `compose`). Nada más.
 
